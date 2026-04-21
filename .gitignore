@@ -1,0 +1,46 @@
+# Local planning (not for repo)
+plan.md
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# Node / frontend
+web/node_modules/
+web/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+web/.env
+web/.env.local
+web/tsconfig.tsbuildinfo
+
+# Generated course data (often >100MB; build locally; do not push to GitHub)
+data/course_index.json
+data/courses_raw.json
+
+# IDE / OS
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+*.log

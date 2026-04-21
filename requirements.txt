@@ -1,0 +1,9 @@
+beautifulsoup4
+httpx
+python-dotenv
+pytest
+numpy
+sentence-transformers
+fastapi
+uvicorn
+hnswlib

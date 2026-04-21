@@ -1,0 +1,35 @@
+:root {
+  --nyu-violet: #57068c;
+  --nyu-violet-dark: #3d0a5c;
+  --nyu-violet-light: #7a3ba8;
+  --nyu-violet-tint: #f3ecf8;
+  --nyu-white: #ffffff;
+  --nyu-gray-900: #1a1a1a;
+  --nyu-gray-600: #5c5c5c;
+  --nyu-gray-200: #e6e6e6;
+  --nyu-shadow: 0 2px 12px rgba(87, 6, 140, 0.12);
+  --nyu-radius: 10px;
+  font-family: "Source Sans 3", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--nyu-gray-900);
+  background-color: var(--nyu-violet-tint);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
